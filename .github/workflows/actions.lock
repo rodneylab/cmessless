@@ -9,7 +9,7 @@ workflows:
         - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/general.yml':
         - 'actions/checkout@v7.0.1'
-        - 'dprint/check@v2.6'
+        - 'dprint/check@v2.7'
         - 'dtolnay/rust-toolchain@stable'
         - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/scorecard.yml':
@@ -39,9 +39,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'dprint/check@v2.6':
-        ref: 'v2.6'
-        commit: 'sha1-371a959e3c77f34a76a03d2c50df2e3f2302d016'
+    'dprint/check@v2.7':
+        ref: 'v2.7'
+        commit: 'sha1-84bad67496489d795764b52b60d0667746b2961f'
         owner_id: 64226271
         repo_id: 347730676
         uses:
