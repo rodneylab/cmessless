@@ -19,7 +19,7 @@ markup_fmt = "0.28.0"
 miette = "7.6.0"
 nom = { version = "8.0.0", features = ["alloc"] }
 notify = "8.2.2"
-notify-debouncer-mini = { version = "0.7.0", default-features = false }
+notify-debouncer-mini = { version = "0.8.0", default-features = false }
 tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
 
 [profile.dev]
